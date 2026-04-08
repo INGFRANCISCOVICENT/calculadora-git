@@ -1,7 +1,7 @@
 import math
 
 def area_cuadrado(lado):
-    return lado * lado
+    return lado * lado + 1
 
 def area_circulo(radio):
     return 3.1416 * radio**2
